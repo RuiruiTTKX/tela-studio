@@ -1,0 +1,33 @@
+{
+  "_说明": "复制成 src/config.json，把下面每一项改成你机器上的真实路径。双反斜杠或正斜杠都行。",
+  "port": 8770,
+  "tela_exe": "C:\\tela\\bin\\tela.exe",
+  "tela_models": "D:\\ComfyUI\\models",
+  "comfy_models": "D:\\ComfyUI\\models",
+  "ffmpeg_dir": "C:\\ffmpeg\\bin",
+  "project_root": "D:\\my-project",
+  "output_dir": "D:\\my-project\\output",
+  "log_dir": "D:\\my-project\\logs",
+  "devices": [
+    {
+      "device": 0,
+      "port": 8765,
+      "enabled": true
+    },
+    {
+      "device": 1,
+      "port": 8766,
+      "enabled": true
+    },
+    {
+      "device": 2,
+      "port": 8767,
+      "enabled": false
+    },
+    {
+      "device": 3,
+      "port": 8768,
+      "enabled": false
+    }
+  ]
+}

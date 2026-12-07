@@ -1,0 +1,35 @@
+# 本地配置
+src/config.json
+config.json
+
+# 打包产物
+src/dist/
+src/build/
+src/*.spec
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时数据
+history.json
+src/history.json
+output/
+logs/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 备份
+*.bak
+*.bak2
+*.bak3
+*.bak4
+*.bak5
+*.bak6
