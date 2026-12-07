@@ -550,7 +550,7 @@ document.querySelectorAll('.tabs [data-tab]').forEach(function(b){
 });
 
 async function loadShotsPane(){
-  const ep=$('ep').value||'EP002';
+  const ep=$('ep').value||'EP001';
   try{
     const arr=await (await fetch('/api/shots?ep='+encodeURIComponent(ep))).json();
     const pinned=arr.filter(function(x){return x.pinned;}).length;
@@ -674,10 +674,7 @@ $('lastf').addEventListener('input', renderFt);
 
 (async()=>{
   await loadShots();
-  const sel=$('ep');
-  if([...sel.options].some(o=>o.value==='EP002')) sel.value='EP002';
-  await loadPrompts('002B');
-  $('shot').value='002B';
+  await loadPrompts('');
   renderThumbs(); renderFt(); loadHistory();
 })();
 async function loadOps(){
