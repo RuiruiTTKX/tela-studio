@@ -430,7 +430,7 @@ class H(BaseHTTPRequestHandler):
         if p == "/api/ops":
             self.send_bytes(200, "application/json", json.dumps(OPS[-80:], ensure_ascii=False).encode()); return
         if p == "/api/shots":
-            ep = (self.qs().get("ep") or ["EP002"])[0]
+            ep = (self.qs().get("ep") or ["EP001"])[0]
             self.send_bytes(200, "application/json", json.dumps(scan_shots(ep), ensure_ascii=False).encode()); return
         if p == "/api/qc":
             jid = (self.qs().get("id") or [""])[0]
